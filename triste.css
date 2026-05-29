@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    color: white;
+}
+p{
+   border: 3px solid purple;
+   
+    border-radius: 20px;
+    
+    padding: 50px;
+    
+    box-shadow: 5px 5px 5px white; 
+    font-size: 18px;
+    font-family: cursive;
+}
+h1{
+    font-family: cursive;
+    text-align: center;
+     border: 3px solid white;
+   
+    border-radius: 20px;
+    
+    padding: 50px;
+    
+    box-shadow: 5px 5px 5px gray; 
+}
